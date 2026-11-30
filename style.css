@@ -11,10 +11,11 @@ html {
 }
 
 body {
-    background: linear-gradient(135deg, #120621 0%, #05020a 100%);
-    color: #f1ebfc;
+    background: linear-gradient(135deg, #051026 0%, #010510 100%);
+    color: #f0f5ff;
     min-height: 100vh;
     padding-top: 80px; 
+    position: relative;
 }
 
 header {
@@ -23,14 +24,14 @@ header {
     left: 0;
     width: 100%;
     height: 80px;
-    background: rgba(22, 10, 43, 0.85);
+    background: rgba(5, 16, 38, 0.95);
     backdrop-filter: blur(12px);
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
     display: flex;
     justify-content: center;
     align-items: center;
     z-index: 1000;
-    border-bottom: 1px solid rgba(157, 78, 221, 0.25);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 nav {
@@ -42,7 +43,7 @@ nav {
 }
 
 nav a {
-    color: #e0aaff;
+    color: #b0d4ff;
     text-decoration: none;
     padding: 10px 15px;
     border-radius: 8px;
@@ -55,16 +56,16 @@ nav a {
 }
 
 nav a.nav-home {
-    background: rgba(123, 44, 191, 0.2);
-    border-color: rgba(157, 78, 221, 0.4);
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.3);
     flex: 1.5;
 }
 
 nav a:hover {
-    background-color: #7b2cbf;
-    color: #ffffff;
-    box-shadow: 0 0 15px rgba(123, 44, 191, 0.6);
-    border-color: #9d4edd;
+    background-color: #ffffff;
+    color: #051026;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+    border-color: #ffffff;
 }
 
 .hero-section {
@@ -73,7 +74,7 @@ nav a:hover {
     justify-content: center;
     align-items: center;
     padding: 40px 20px;
-    background: radial-gradient(circle at center, rgba(123, 44, 191, 0.15) 0%, transparent 70%);
+    background: radial-gradient(circle at center, rgba(0, 128, 255, 0.15) 0%, transparent 70%);
     text-align: center;
 }
 
@@ -84,8 +85,8 @@ nav a:hover {
 
 .logo-badge {
     display: inline-block;
-    background: linear-gradient(45deg, #7b2cbf, #9d4edd);
-    color: #fff;
+    background: linear-gradient(45deg, #0052cc, #0080ff);
+    color: #ffffff;
     padding: 6px 20px;
     border-radius: 20px;
     font-weight: 700;
@@ -93,21 +94,26 @@ nav a:hover {
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-bottom: 24px;
-    box-shadow: 0 0 20px rgba(123, 44, 191, 0.5);
+    box-shadow: 0 0 20px rgba(0, 128, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.logo-badge::before {
+    content: "🎄 ";
 }
 
 .hero-section h1 {
     font-size: 3.5rem;
-    color: #fff;
+    color: #ffffff;
     margin-bottom: 20px;
     letter-spacing: 1px;
-    text-shadow: 0 0 30px rgba(199, 125, 255, 0.3);
+    text-shadow: 0 0 30px rgba(0, 128, 255, 0.4), 0 0 10px rgba(255, 255, 255, 0.5);
 }
 
 .hero-section p {
     font-size: 1.25rem;
     line-height: 1.7;
-    color: #c77dff;
+    color: #cbdcf7;
     margin-bottom: 40px;
 }
 
@@ -121,35 +127,44 @@ nav a:hover {
 .cta-button {
     display: inline-block;
     padding: 14px 35px;
-    background: #7b2cbf;
-    color: #fff;
+    background: #ffffff;
+    color: #051026;
     text-decoration: none;
     font-weight: 600;
     border-radius: 30px;
     transition: all 0.3s ease;
-    border: 1px solid #9d4edd;
-    box-shadow: 0 5px 20px rgba(123, 44, 191, 0.4);
+    border: 1px solid #0080ff;
+    box-shadow: 0 5px 20px rgba(0, 128, 255, 0.3);
     text-align: center;
 }
 
 .cta-button:hover {
-    background: #9d4edd;
+    background: #0080ff;
+    color: #ffffff;
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(157, 78, 221, 0.6);
+    box-shadow: 0 8px 25px rgba(0, 128, 255, 0.6);
+    border-color: #ffffff;
 }
 
 .cta-secondary {
+    display: inline-block;
+    padding: 14px 35px;
     background: transparent;
-    color: #e0aaff;
-    border-color: rgba(157, 78, 221, 0.6);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.5);
     box-shadow: none;
+    text-align: center;
 }
 
 .cta-secondary:hover {
-    background: rgba(123, 44, 191, 0.2);
-    color: #fff;
-    border-color: #9d4edd;
-    box-shadow: 0 5px 20px rgba(123, 44, 191, 0.2);
+    background: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+    border-color: #ffffff;
+    box-shadow: 0 5px 20px rgba(255, 255, 255, 0.2);
 }
 
 .day-section {
@@ -159,41 +174,41 @@ nav a:hover {
     justify-content: center;
     align-items: center;
     padding: 100px 20px; 
-    border-bottom: 1px solid rgba(157, 78, 221, 0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
     text-align: center;
 }
 
 .day-section:nth-child(even) {
-    background: rgba(60, 9, 108, 0.15);
+    background: rgba(0, 80, 255, 0.03);
 }
 
 .day-section:nth-child(odd) {
-    background: rgba(94, 9, 142, 0.05);
+    background: rgba(5, 16, 38, 0.4);
 }
 
 .day-section h2 {
     font-size: 2.5rem;
-    color: #c77dff;
+    color: #ffffff;
     margin-bottom: 25px;
     text-transform: uppercase;
     letter-spacing: 2px;
-    text-shadow: 0 0 20px rgba(199, 125, 255, 0.3);
+    text-shadow: 0 0 20px rgba(0, 128, 255, 0.3), 0 0 10px rgba(255, 255, 255, 0.3);
 }
 
 .content-box {
-    background: rgba(20, 9, 41, 0.75);
-    border: 1px solid rgba(157, 78, 221, 0.25);
+    background: rgba(10, 25, 55, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     padding: 40px;
     border-radius: 20px;
     max-width: 700px;
     width: 100%;
-    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), inset 0 0 20px rgba(0, 128, 255, 0.05);
 }
 
 .content-box p {
     font-size: 1.15rem;
     line-height: 1.7;
-    color: #d8bbff;
+    color: #e2ecf7;
 }
 
 .date-list {
@@ -210,10 +225,10 @@ nav a:hover {
     justify-content: space-between;
     align-items: center;
     padding: 16px 24px;
-    background: rgba(36, 17, 69, 0.4);
-    border: 1px solid rgba(157, 78, 221, 0.2);
+    background: rgba(5, 16, 38, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
     border-radius: 12px;
-    color: #d8bbff;
+    color: #b0d4ff;
     text-decoration: none;
     font-weight: 600;
     font-size: 1.1rem;
@@ -221,32 +236,34 @@ nav a:hover {
 }
 
 .date-item:hover {
-    background: rgba(123, 44, 191, 0.3);
-    border-color: #9d4edd;
-    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #ffffff;
+    color: #ffffff;
     transform: translateX(5px);
-    box-shadow: 0 4px 15px rgba(123, 44, 191, 0.3);
+    box-shadow: 0 4px 15px rgba(0, 128, 255, 0.2);
 }
 
 .day-calendar {
     font-size: 0.95rem;
-    color: #c77dff;
-    background: rgba(199, 125, 255, 0.15);
+    color: #ffffff;
+    background: rgba(0, 128, 255, 0.2);
     padding: 4px 12px;
     border-radius: 20px;
-    border: 1px solid rgba(199, 125, 255, 0.3);
+    border: 1px solid rgba(0, 128, 255, 0.4);
     transition: all 0.3s ease;
 }
 
 .date-item:hover .day-calendar {
-    background: #9d4edd;
-    color: #fff;
+    background: #0080ff;
+    border-color: #ffffff;
+    color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 128, 255, 0.5);
 }
 
 .norm-container {
     margin-top: 30px;
     padding-top: 25px;
-    border-top: 1px solid rgba(157, 78, 221, 0.2);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
     text-align: left;
 }
 
@@ -256,15 +273,15 @@ nav a:hover {
     align-items: center;
     font-size: 1.4rem;
     font-weight: 700;
-    color: #c77dff;
+    color: #ffffff;
     text-transform: uppercase;
     letter-spacing: 1px;
     margin-bottom: 15px;
-    text-shadow: 0 0 10px rgba(199, 125, 255, 0.2);
+    text-shadow: 0 0 15px rgba(0, 128, 255, 0.3);
 }
 
 .norm-user-content {
-    color: #f1ebfc;
+    color: #e2ecf7;
     font-size: 1.1rem;
     line-height: 1.6;
 }
@@ -284,17 +301,17 @@ nav a:hover {
     max-width: 100%;
     height: auto; 
     border-radius: 12px; 
-    border: 1px solid rgba(157, 78, 221, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.15);
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
     object-fit: cover;
 }
 
 .day-section h1,
 .day-section h3 {
-    color: #c77dff;
+    color: #ffffff;
     text-transform: uppercase;
     letter-spacing: 2px;
-    text-shadow: 0 0 20px rgba(199, 125, 255, 0.3);
+    text-shadow: 0 0 20px rgba(0, 128, 255, 0.3);
     text-align: center;
 }
 
@@ -302,7 +319,7 @@ nav a:hover {
     body {
         padding-top: 140px; 
     }
-    
+
     header {
         height: auto;
         padding: 12px 0;
